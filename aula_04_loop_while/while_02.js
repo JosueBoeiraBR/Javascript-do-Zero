@@ -1,16 +1,3 @@
-/**
- * Exercício com while (Sistema de análise de vendas)
-Requisitos
-1. Registrar os valores das vendas até que seja digitado 0.
-2. Não permitir valores negativos. Se o usuário digitar um valor negativo, mostrar uma mensagem de erro e não contabilizar essa venda.
-3. Mostrar a quantidade total de vendas válidas.
-4. Mostrar o valor total arrecadado.
-5. Calcular o valor médio das vendas.
-6. Identificar a maior e a menor venda.
-7. Contar quantas vendas foram superiores a R$ 500.
-8. Contar quantas vendas ficaram entre R$ 100 e R$ 500 (inclusive).
-9. Contar quantas vendas foram inferiores a R$ 100.
- */
 
 const leia = require('readline-sync');
 
